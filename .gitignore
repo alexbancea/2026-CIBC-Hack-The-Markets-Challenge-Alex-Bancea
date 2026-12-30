@@ -1,0 +1,32 @@
+# Publication allowlist: everything is private unless explicitly listed here.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/.env.example
+!/notebooks/
+/notebooks/*
+!/notebooks/part1.ipynb
+!/notebooks/part2.ipynb
+!/notebooks/part3.ipynb
+!/results/
+/results/*
+!/results/saved_results.json
+!/results/figures/
+/results/figures/*
+!/results/figures/part2_cell17_0.png
+!/results/figures/part2_cell18_0.png
+!/results/figures/part3_cell7_0.png
+!/results/figures/part3_cell8_0.png
+!/results/figures/part3_cell8_1.png
+!/scripts/
+/scripts/*
+!/scripts/verify_saved_results.py
+# Defense in depth for credentials, local data, and generated files.
+**/.env
+**/.env.*
+!/.env.example
+**/*.csv
+**/.ipynb_checkpoints/
+**/__pycache__/
+**/*.pyc

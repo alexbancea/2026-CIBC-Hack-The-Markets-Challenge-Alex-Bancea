@@ -1,0 +1,10 @@
+# Historical direct dependency versions recorded in recovered notebook outputs.
+# Python 3.12.10 was recorded in notebook metadata; Python 3.12+ is recommended.
+pandas==2.3.3
+numpy==2.4.1
+matplotlib==3.10.8
+yfinance==1.0
+google-generativeai==0.8.6
+# Notebook viewing/execution; not required by the offline verifier.
+jupyterlab>=4,<5
+ipykernel>=6,<8

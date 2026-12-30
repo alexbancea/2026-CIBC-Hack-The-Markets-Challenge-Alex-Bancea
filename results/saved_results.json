@@ -1,0 +1,54 @@
+{
+  "provenance": "Transcribed from recovered saved outputs, not new model calls.",
+  "baseline_printed": "===== BACKTEST RESULTS =====\nTotal Return: 30.79%\nAnnualized Volatility: 21.65%\nSharpe Ratio: 2.65\nMax Drawdown: -7.70%",
+  "grid_saved_top10_and_best": "(    span  threshold  total_return    sharpe\n 27     5      0.500      0.330529  0.290890\n 26     5      0.417      0.335936  0.279523\n 32     7      0.333      0.339450  0.274662\n 33     7      0.417      0.324542  0.272194\n 10     2      0.250      0.413459  0.270801\n 38    10      0.250      0.340440  0.269470\n 40    10      0.417      0.312703  0.264751\n 34     7      0.500      0.294850  0.264635\n 39    10      0.333      0.318105  0.262306\n 20     3      0.500      0.294783  0.260785,\n {'span': 5.0,\n  'threshold': 0.5,\n  'total_return': 0.3305294997685475,\n  'sharpe': 0.29088991585823365},\n {'span': 2.0,\n  'threshold': 0.0,\n  'total_return': 0.5039876386118911,\n  'sharpe': 0.23631221712507858})",
+  "optimal_metrics_saved": {
+    "n_days": 124,
+    "total_return": 0.3305294997685475,
+    "annualized_return": 0.7866924673822944,
+    "annualized_volatility": 0.12809718060781827,
+    "annualized_sharpe": 4.5990766690925415,
+    "max_drawdown": -0.03388247401795774
+  },
+  "relative_metrics_saved": {
+    "part2": {
+      "SPY": {
+        "n_obs": 123.0,
+        "Alpha (mean daily excess)": 0.0009726552595507289,
+        "Alpha (cumulative excess)": 0.1147697354750643,
+        "Beta": 0.5428201184065674,
+        "Information Ratio (daily)": 0.07281746784101568
+      },
+      "Equal-Weight Buy & Hold": {
+        "n_obs": 124.0,
+        "Alpha (mean daily excess)": -0.0025639394429602808,
+        "Alpha (cumulative excess)": -0.28795533262030915,
+        "Beta": 0.2490686587957244,
+        "Information Ratio (daily)": -0.13871142159537933
+      }
+    },
+    "part3": {
+      "SPY": {
+        "n_obs": 123.0,
+        "Alpha (mean daily excess)": 0.0010701782519542792,
+        "Alpha (cumulative excess)": 0.13769168732630832,
+        "Beta": 0.6412010439835507,
+        "Information Ratio (daily)": 0.16545690322378986
+      },
+      "Equal-Weight Buy & Hold": {
+        "n_obs": 124.0,
+        "Alpha (mean daily excess)": -0.0024847303330522543,
+        "Alpha (cumulative excess)": -0.272993590839538,
+        "Beta": 0.3388849263911082,
+        "Information Ratio (daily)": -0.19303247468006898
+      }
+    }
+  },
+  "original_figure_sha256": {
+    "part2_cell17_0.png": "53a0747c395f443337bc9a0916eacb8256aeb368e87e3f30e397a423e039799f",
+    "part2_cell18_0.png": "9b7725b0ccbf0214db40ff642966a4a2cc57fcee8d5f2a10792a7fda9713405c",
+    "part3_cell7_0.png": "229f9cee3af481b8ab7874387b2b65eaabcd9c0ba7958c69845e86bb7524fc1c",
+    "part3_cell8_0.png": "12457b938cfd3e4597dab214d44cd2dda45a2bd1e16866610f0eda9fa2b16b13",
+    "part3_cell8_1.png": "b4b9e291e43a910a33ee5b155046a2150f5b5c98da49dd1f44a5a3252adda309"
+  }
+}
